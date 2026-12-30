@@ -1,0 +1,33 @@
+ACRISOL ENERGIA SOLAR - SITE INICIAL
+
+Arquivos:
+- index.html: página principal
+- sobre.html: página institucional
+- privacidade.html: política de privacidade (modelo inicial)
+- termos.html: termos de uso (modelo inicial)
+- assets/css/style.css: estilos personalizados
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie todos os arquivos e pastas mantendo a estrutura.
+
+Dependências externas:
+- Bootstrap 5.3.3 e Bootstrap Icons via jsDelivr
+- Fontes Google Fonts
+- Fotografias de referência hospedadas no Unsplash
+
+IMAGENS:
+As imagens atuais são fotografias de referência remotas do Unsplash. Verifique a licença e a página de cada imagem antes de publicar; substitua pelas imagens próprias que o cliente enviar quando disponíveis. Não há garantia de exclusividade das imagens.
+
+IMPORTANTE:
+A Política de Privacidade e os Termos são modelos iniciais, não parecer jurídico. Revise-os para refletir os cookies, formulários, ferramentas de análise, anúncios, pixels, fornecedores e processos realmente utilizados pela empresa. O site ainda não possui formulário de captação. Se adicionar Google Ads/Analytics, Tag Manager, remarketing ou cookies não essenciais, implemente aviso/consentimento conforme aplicável e atualize a política.
+
+DADOS INCLUÍDOS:
+Acrisol Energia Solar LTDA
+CNPJ 30.339.469/0001-10
+Rua Dr. Mattos, 921, Loja 01, Centro, Rio Bonito - RJ, CEP 28800-000
+Telefone (21) 2734-4306
+E-mail celso@rmfernandes.com
+
+O telefone foi utilizado no link wa.me como +55 21 2734-4306. Confirme se este número também recebe WhatsApp antes de publicar.
